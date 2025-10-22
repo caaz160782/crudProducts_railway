@@ -1,0 +1,30 @@
+[
+  {
+    "id": "C003",
+    "nombre": "monitor",
+    "categoria": "electronica",
+    "precio": 1560.0,
+    "en_stock": true
+  },
+  {
+    "id": "D003",
+    "nombre": "tv",
+    "categoria": "electronica",
+    "precio": 14560.0,
+    "en_stock": true
+  },
+  {
+    "id": "A001",
+    "nombre": "laptop gamer",
+    "categoria": "electronica",
+    "precio": 14560.52,
+    "en_stock": false
+  },
+  {
+    "id": "F006",
+    "nombre": "lavadora",
+    "categoria": "electrodomesticos",
+    "precio": 8796.0,
+    "en_stock": true
+  }
+]
