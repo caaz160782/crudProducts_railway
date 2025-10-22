@@ -3,7 +3,7 @@ from typing import List
 from models import Product
 import os
 
-FILE_PATH = "products.txt"
+FILE_PATH = "products.json"
 
 def load_products() -> List[Product]:
     if not os.path.exists(FILE_PATH):
